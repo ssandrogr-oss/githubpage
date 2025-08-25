@@ -1,0 +1,14 @@
+body{
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #e8c288;
+    font-family: 'Arial', sans-serif;
+    flex-direction: column;
+
+}
+.container_yes{
+    text-align: center;
+}
